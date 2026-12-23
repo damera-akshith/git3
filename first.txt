@@ -1,2 +1,3 @@
 start
 second line in second commit
+this is my newbranch2
